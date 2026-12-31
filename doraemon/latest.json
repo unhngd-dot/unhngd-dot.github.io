@@ -1,10 +1,10 @@
 {
-  "version": "1.1.5",
-  "notes": "## What's Changed\n* Remove ears Doraemon does not have — from rig and icon by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/22\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.4...v1.1.5",
-  "publishedAt": "2026-12-31T10:44:17.257Z",
+  "version": "1.1.6",
+  "notes": "**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.5...v1.1.6",
+  "publishedAt": "2026-12-31T11:33:47.294Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.5.apk",
-    "sha256": "69c35f3f907fbea01956ce2a338104c9f58ffba80deaec45237c0d02713e5a9d",
-    "size": 9215432
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.6.apk",
+    "sha256": "331692d20cbe813c2c415d91c28cfe5456b893e7975584b2844a4bcb8302f131",
+    "size": 8777044
   }
 }
