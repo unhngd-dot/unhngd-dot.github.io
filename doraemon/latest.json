@@ -1,0 +1,10 @@
+{
+  "version": "1.1.3",
+  "notes": "## What's Changed\n* Security fixes, encrypted key vault, memory cues, and private-repo update channel by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/20\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.2...v1.1.3\n\n## What's Changed\n* Security fixes, encrypted key vault, memory cues, and private-repo update channel by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/20\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.2...v1.1.3",
+  "publishedAt": "2026-12-31T10:09:05.696Z",
+  "apk": {
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.3.apk",
+    "sha256": "e24d7fb280ac0eaeab2fda7e26306f32089295f7421fceb01de51b87ac92cb1c",
+    "size": 9260932
+  }
+}
