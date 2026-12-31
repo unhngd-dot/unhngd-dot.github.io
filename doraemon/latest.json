@@ -1,10 +1,10 @@
 {
-  "version": "1.1.9",
-  "notes": "**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.8...v1.1.9",
-  "publishedAt": "2026-12-31T20:43:56.930Z",
+  "version": "1.1.10",
+  "notes": "## What's Changed\n* revert: restore last working app baseline by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/23\n* revert: restore last working app baseline by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/24\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.9...v1.1.10",
+  "publishedAt": "2026-12-31T21:43:12.761Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.9.apk",
-    "sha256": "9b537b0e962c4782a7bd77f77a77484d2e16e6a3a8f5abeb8d2b8a47fc935a26",
-    "size": 8779536
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.10.apk",
+    "sha256": "454481e7829a904976f036faaae1420f4cae6ae31968ecee914f5f574a22c3e1",
+    "size": 8779256
   }
 }
