@@ -1,10 +1,10 @@
 {
-  "version": "1.1.32",
-  "notes": "## What's Changed\n* Retry transient NVIDIA socket drops; honor Stop on native by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/32\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.31...v1.1.32",
-  "publishedAt": "2027-01-01T17:33:50.622Z",
+  "version": "1.1.33",
+  "notes": "## What's Changed\n* Smooth opening intro: no mid-fade pop or double hand-off by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/33\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.32...v1.1.33",
+  "publishedAt": "2027-01-01T17:40:27.506Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.32.apk",
-    "sha256": "f156b553d18cf1612d222df3477a6ef8e4bec9e5e0414f8602339779e9ac1614",
-    "size": 4122453
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.33.apk",
+    "sha256": "a394442ad6fecea4303f7d7f660314bd27b80774e3d758ce2a8fb0053f2a1b57",
+    "size": 4122845
   }
 }
