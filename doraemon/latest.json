@@ -1,10 +1,10 @@
 {
-  "version": "1.1.17",
-  "notes": "## What's Changed\n* feat: give chat answers full width by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/27\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.16...v1.1.17",
-  "publishedAt": "2027-01-01T11:13:58.168Z",
+  "version": "1.1.18",
+  "notes": "## What's Changed\n* feat: restore conceptual teaching prompt by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/28\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.17...v1.1.18",
+  "publishedAt": "2027-01-01T11:30:33.087Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.17.apk",
-    "sha256": "3871de22ba94d300897199a528a732383febb9d584a59da94f29d5763d3b22c7",
-    "size": 4118793
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.18.apk",
+    "sha256": "cf8ff38f00f79095615e7cabd3d045dec5705d2950649c5669ac11fa0139bef9",
+    "size": 4119397
   }
 }
