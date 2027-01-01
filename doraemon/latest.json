@@ -1,10 +1,10 @@
 {
-  "version": "1.1.22",
-  "notes": "## What's Changed\n* Read aloud: speak equations and full replies by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/30\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.21...v1.1.22",
-  "publishedAt": "2027-01-01T14:09:34.244Z",
+  "version": "1.1.23",
+  "notes": "## What's Changed\n* Read aloud resilience; Doraemon ignores clicks by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/31\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.22...v1.1.23",
+  "publishedAt": "2027-01-01T14:29:47.153Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.22.apk",
-    "sha256": "00a5cdf408bc713653d841eeff8e62d2c17122a48dcbaf465053fc842ca60d77",
-    "size": 4122201
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.23.apk",
+    "sha256": "ca0218d8f9a87d51c107a9ab72eb5a9e9cb9609858f5a805d4dddd13f1e7bdab",
+    "size": 4121921
   }
 }
