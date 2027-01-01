@@ -1,10 +1,10 @@
 {
-  "version": "1.1.23",
-  "notes": "## What's Changed\n* Read aloud resilience; Doraemon ignores clicks by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/31\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.22...v1.1.23",
-  "publishedAt": "2027-01-01T14:29:47.153Z",
+  "version": "1.1.24",
+  "notes": "**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.23...v1.1.24",
+  "publishedAt": "2027-01-01T14:57:54.515Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.23.apk",
-    "sha256": "ca0218d8f9a87d51c107a9ab72eb5a9e9cb9609858f5a805d4dddd13f1e7bdab",
-    "size": 4121921
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.24.apk",
+    "sha256": "e1f290c269367207e10fc12b3d771f3e2bfe3900231bd2eaf2217331bb8746db",
+    "size": 4121761
   }
 }
