@@ -1,10 +1,10 @@
 {
-  "version": "1.1.13",
-  "notes": "**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.12...v1.1.13",
-  "publishedAt": "2027-01-01T06:43:59.332Z",
+  "version": "1.1.14",
+  "notes": "**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.13...v1.1.14",
+  "publishedAt": "2027-01-01T07:05:15.465Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.13.apk",
-    "sha256": "08f4c0b03be731a568328ea60e4472d432d6e0399e4d7dec8c0ca8362e23724e",
-    "size": 3944104
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.14.apk",
+    "sha256": "2be2da08a1ca0b6e7be8ece46dff4160551a3779c2706f8ac65cb23ca441f332",
+    "size": 3945264
   }
 }
