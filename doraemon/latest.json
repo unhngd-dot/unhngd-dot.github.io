@@ -1,10 +1,10 @@
 {
-  "version": "1.1.15",
-  "notes": "**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.14...v1.1.15",
-  "publishedAt": "2027-01-01T07:21:30.477Z",
+  "version": "1.1.16",
+  "notes": "## What's Changed\n* feat: polish Doraemon UI by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/26\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.15...v1.1.16\n\n## What's Changed\n* feat: polish Doraemon UI by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/26\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.15...v1.1.16\n\n## What's Changed\n* feat: polish Doraemon UI by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/26\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.15...v1.1.16",
+  "publishedAt": "2027-01-01T10:40:29.553Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.15.apk",
-    "sha256": "22c4ed81b5bfb30ff4c017a4b97bb059a76dcb84034d02d9c5a0c871507aeacb",
-    "size": 3945812
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.16.apk",
+    "sha256": "6a62b9b978e70d29c10b5365e060c2bc54c6bf837b806d0e02b69a5ac2cd8ffb",
+    "size": 4118661
   }
 }
