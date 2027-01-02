@@ -1,10 +1,10 @@
 {
-  "version": "1.1.44",
-  "notes": "## What's Changed\n* fix(figures): ink-only model SVGs, real captions, full-screen that fills the screen by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/42\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.43...v1.1.44",
-  "publishedAt": "2027-01-02T12:11:16.057Z",
+  "version": "1.1.45",
+  "notes": "## What's Changed\n* feat(chat): copy your own prompts, and keep answering when the app is backgrounded by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/43\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.44...v1.1.45",
+  "publishedAt": "2027-01-02T12:19:16.463Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.44.apk",
-    "sha256": "7abfee689af19819aad3b958b63f2c969e3010eb59bb8475160f418180dd20af",
-    "size": 4135389
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.45.apk",
+    "sha256": "35dba40d6d814068fbec815893716d5d322f75c180d27559706aba41e9032f8f",
+    "size": 4137349
   }
 }
