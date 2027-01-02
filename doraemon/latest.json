@@ -1,10 +1,10 @@
 {
-  "version": "1.1.35",
-  "notes": "**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.34...v1.1.35",
-  "publishedAt": "2027-01-01T19:39:02.485Z",
+  "version": "1.1.36",
+  "notes": "## What's Changed\n* Read aloud: explain why Doraemon's voice isn't playing by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/34\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.35...v1.1.36",
+  "publishedAt": "2027-01-02T05:52:57.089Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.35.apk",
-    "sha256": "78fb015b81e26530a5f4078182564de6c90bf8d40c4276bde777d0b92f3cd8a2",
-    "size": 4124437
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.36.apk",
+    "sha256": "9dc0ffba10cec49572fa21597d1c3bf93f85dd7fce4c78cfb44e61dd77cb54e3",
+    "size": 4124605
   }
 }
