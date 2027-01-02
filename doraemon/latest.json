@@ -1,10 +1,10 @@
 {
-  "version": "1.1.39",
-  "notes": "## What's Changed\n* feat: add Doraemon About section by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/37\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.38...v1.1.39",
-  "publishedAt": "2027-01-02T10:07:40.642Z",
+  "version": "1.1.40",
+  "notes": "## What's Changed\n* feat: streamline AI model selection by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/38\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.39...v1.1.40",
+  "publishedAt": "2027-01-02T11:02:12.805Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.39.apk",
-    "sha256": "2e69e94e8367dfd12d55ab952162260eb39dffff1d9ef430c40e282fc04d223a",
-    "size": 4125273
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.40.apk",
+    "sha256": "e7bc7f87954ad2a32fdd93c78c972f101993f20b73a50064526b2b95771123b8",
+    "size": 4127177
   }
 }
