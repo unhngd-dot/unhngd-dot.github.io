@@ -1,10 +1,10 @@
 {
-  "version": "1.1.42",
-  "notes": "## What's Changed\n* feat(ui): one professional Doraemon design system (with a reviewable demo) by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/40\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.41...v1.1.42",
-  "publishedAt": "2027-01-02T11:51:54.429Z",
+  "version": "1.1.43",
+  "notes": "## What's Changed\n* feat(figures): designed figure plates, a real chart palette and full-screen reading by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/41\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.42...v1.1.43",
+  "publishedAt": "2027-01-02T11:58:51.276Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.42.apk",
-    "sha256": "a3b1f31da8beef9ad41ff6d0ab5de75be4e20be537729e4039814628879a9004",
-    "size": 4131093
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.43.apk",
+    "sha256": "184717f2a5b14be462469006d069dfec317d24b12226400f4ab474fb40b6a4df",
+    "size": 4133325
   }
 }
