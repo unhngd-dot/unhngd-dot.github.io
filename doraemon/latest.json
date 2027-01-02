@@ -1,10 +1,10 @@
 {
-  "version": "1.1.43",
-  "notes": "## What's Changed\n* feat(figures): designed figure plates, a real chart palette and full-screen reading by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/41\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.42...v1.1.43",
-  "publishedAt": "2027-01-02T11:58:51.276Z",
+  "version": "1.1.44",
+  "notes": "## What's Changed\n* fix(figures): ink-only model SVGs, real captions, full-screen that fills the screen by @unhngd-dot in https://github.com/unhngd-dot/Ai/pull/42\n\n\n**Full Changelog**: https://github.com/unhngd-dot/Ai/compare/v1.1.43...v1.1.44",
+  "publishedAt": "2027-01-02T12:11:16.057Z",
   "apk": {
-    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.43.apk",
-    "sha256": "184717f2a5b14be462469006d069dfec317d24b12226400f4ab474fb40b6a4df",
-    "size": 4133325
+    "url": "https://unhngd-dot.github.io/doraemon/doraemon-v1.1.44.apk",
+    "sha256": "7abfee689af19819aad3b958b63f2c969e3010eb59bb8475160f418180dd20af",
+    "size": 4135389
   }
 }
